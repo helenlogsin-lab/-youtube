@@ -1,0 +1,5 @@
+{
+  "name": "ViralScript AI",
+  "description": "Analyze viral YouTube transcripts and replicate their success formula for new topics using Gemini AI.",
+  "requestFramePermissions": []
+}
