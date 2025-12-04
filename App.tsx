@@ -139,8 +139,8 @@ export default function App() {
           </div>
         )}
 
-        {/* API Key Settings (Visible in IDLE state) */}
-        {appState === AppState.IDLE && (
+        {/* API Key Settings (Visible in IDLE state only when no API key) */}
+        {appState === AppState.IDLE && !apiKey && (
           <div className="max-w-2xl mx-auto mb-6">
             <ApiKeySettings apiKey={apiKey} onSave={handleSaveApiKey} />
           </div>
